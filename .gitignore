@@ -1,0 +1,13 @@
+# Android / Gradle 构建产物
+android/app/build/
+android/app/src/main/assets/www/
+android/.gradle/
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
