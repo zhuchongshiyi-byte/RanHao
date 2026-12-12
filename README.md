@@ -6,7 +6,7 @@
 - **收藏 / 偏好 / 提醒保存在本机**（localStorage），换设备不自动同步
 - **数据来源可查**：竞赛目录来自学校官方文件，未核实信息明确标注「待核实」
 
-> 📦 预编译安装包：[njtech-competition.apk](njtech-competition.apk)（Android 7.0+，下载后直接安装即可）
+> 📦 预编译安装包：[点击直接下载 APK](https://github.com/zhuchongshiyi-byte/RanHao/blob/main/njtech-competition.apk?raw=1)（Android 7.0+，下载后直接安装即可）
 
 ## 数据来源
 
